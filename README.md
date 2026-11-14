@@ -54,6 +54,12 @@ Proactive Full Stack Developer with hands-on experience in web development, busi
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 
+**Testing (Unit, Integration, E2E):**
+![Jest](https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
+![xUnit](https://img.shields.io/badge/xUnit-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+
 **Tools, Infrastructure & Design:**
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Azure](https://img.shields.io/badge/Microsoft_Azure-0089D6?style=for-the-badge&logo=microsoft-azure&logoColor=white)
@@ -86,9 +92,14 @@ employees improve their skills through gamification
 
 *   **Tech Stack:**
 *   **Backend:** ![.NET](https://img.shields.io/badge/.NET_10-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white)
-*   **Frontend:** ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Redux](https://img.shields.io/badge/Redux-593D88?style=flat-square&logo=redux&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white) ![Ant Design](https://img.shields.io/badge/Ant_Design-0170FE?style=flat-square&logo=antdesign&logoColor=white) ![MUI](https://img.shields.io/badge/MUI-007FFF?style=flat-square&logo=mui&logoColor=white)
+*   **Frontend:** ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Redux](https://img.shields.io/badge/Redux-593D88?style=flat-square&logo=redux&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white) 
+![Vite](https://img.shields.io/badge/Vite-B73BFE?style=flat-square&logo=vite&logoColor=FFD62E)![Ant Design](https://img.shields.io/badge/Ant_Design-0170FE?style=flat-square&logo=antdesign&logoColor=white) ![MUI](https://img.shields.io/badge/MUI-007FFF?style=flat-square&logo=mui&logoColor=white)
 *   **Database:** ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
 *   **Infrastructure:** ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Azure](https://img.shields.io/badge/Azure-0089D6?style=flat-square&logo=microsoft-azure&logoColor=white)
+*   Testing (Unit, Integration, E2E): ![Jest](https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
+![xUnit](https://img.shields.io/badge/xUnit-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
 
 
 
@@ -97,7 +108,8 @@ employees improve their skills through gamification
 * User stories and acceptance criteria
 * UI/UX prototyping in Figma and HTML/CSS
 * Full-stack web development
-* Testing, debugging, and functional validation
+* Tests (Unit, Integration, and End-to-End (E2E) tests) to ensure code quality and reliability.
+* Debugging and functional validation
 * Collaboration with stakeholder and development team
 * Agile/Scrum ceremonies using Jira, Kanban, Confluence and delivery support
 ---
@@ -115,7 +127,7 @@ employees improve their skills through gamification
 ### 🎓 Education & Certificates
 
 *   **BSUIR** (Belarusian State University of Informatics and Radioelectronics) — Software Engineering and Game Design. Gratuated with honors
-*   **AI Certificates:** Claude 101, Claude Code 101, Claude Introduction to subagents, Claude Platform 101 
+*   **AI Certificates:** Claude 101, Claude Code 101, Claude Introduction to subagents, Introduction to Claude Cowork Claude Platform 101
 
 ---
 
@@ -125,11 +137,12 @@ employees improve their skills through gamification
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=TanyaKiseliova&theme=radical&hide_border=true" alt="GitHub Streak" />
 </p>
 
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=TanyaKiseliova&theme=radical" alt="Profile Details" />
+</p>
+
 
 <p align="center">
   <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=TanyaKiseliova&layout=compact&theme=radical" alt="Top Languages" />
 </p>
 
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=TanyaKiseliova&theme=radical" alt="Profile Details" />
-</p>

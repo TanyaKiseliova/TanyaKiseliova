@@ -127,8 +127,13 @@ employees improve their skills through gamification
 ### 🎓 Education & Certificates
 
 *   **BSUIR** (Belarusian State University of Informatics and Radioelectronics) — Software Engineering and Game Design. Gratuated with honors
-*   **AI Certificates:** Claude 101, Claude Code 101, Claude Introduction to subagents, Introduction to Claude Cowork Claude Platform 101
-
+*   **AI Certificates:**
+    - Claude 101
+    - Claude Code 101
+    - Claude Platform 101
+    - Claude Introduction to subagents
+    - Introduction to Claude Cowork 
+    - AI Fluency: AI Capabilities and Limitations
 ---
 
 ### 📊 GitHub Stats

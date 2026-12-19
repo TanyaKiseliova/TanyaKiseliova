@@ -134,6 +134,7 @@ employees improve their skills through gamification
     - Claude Introduction to subagents
     - Introduction to Claude Cowork 
     - AI Fluency: AI Capabilities and Limitations
+    - AI Fluency Framework and Foundations
 ---
 
 ### 📊 GitHub Stats
